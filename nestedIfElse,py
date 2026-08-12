@@ -1,0 +1,93 @@
+name = input("enter name:")
+
+Class = int(input("enter class(between 1 to 10):"))
+if not (0<Class<11):
+    print("invalid class")
+    exit()
+
+section = input("enter section(A/B/C):")
+section = section.upper()
+if section != "A" and section != "B" and section != "C":
+    print("invalid section")
+    exit()
+print("name :",name)
+print("class :",Class)
+print("section :",section)
+    
+maths =float(input("enter maths marks:"))
+if not (0 <= maths <= 100):
+    print("Invalid marks entered")
+    exit() 
+if maths <50:
+    print("maths fail")
+elif maths>=50:
+    print("maths pass")
+    if 50<=maths<60:
+        print("good")
+    elif 60<=maths<80:
+        print("very good")
+    elif 80<=maths<=100:
+        print("excellent")
+    
+english=float(input("enter english marks:"))
+if not (0 <= english <= 100):
+    print("Invalid marks entered")
+    exit()
+if english <50:
+    print("english fail")
+elif english>=50:
+    print("english pass")
+    if 50<=english<60:
+        print("good")
+    elif 60<=english<80:
+        print("very good")
+    elif 80<=english<=100:
+        print("excellent")
+science=float(input("enter science marks:"))    
+if not (0 <= science <= 100):
+    print("Invalid marks entered")
+    exit()
+if science <50:
+    print("science fail")
+elif science>=50:
+    print("science pass")
+    if 50<=science<60:
+        print("good")
+    elif 60<=science<80:
+        print("very good")
+    elif 80<=science<=100:
+        print("excellent")
+social=float(input("enter social marks:"))
+if not (0 <= social <= 100):
+    print("Invalid marks entered")
+    exit()
+if social <50:
+    print("social fail")
+elif social>=50:
+    print("social pass")
+    if 50<=social<60:
+        print("good")
+    elif 60<=social<80:
+        print("very good")
+    elif 80<=social<=100:
+        print("excellent")
+spiritual=float(input("enter spiritual marks:"))
+if not (0 <= spiritual <= 100):
+    print("Invalid marks entered")
+    exit()
+if spiritual <50:
+    print("spiritual fail")
+elif spiritual>=50:
+    print("spiritual pass")
+    if 50<=spiritual<60:
+        print("good")
+    elif 60<=spiritual<80:
+        print("very good")
+    elif 80<=spiritual<=100:
+        print("excellent")
+
+total = maths+english+science+social+spiritual
+average = total /5
+print("total marks :", total)
+print("average marks :", average)   
+
