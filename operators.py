@@ -29,4 +29,5 @@ print(~12)  #bitwise not operator
 
 print(~-12) 
 print(-12<<2)
+print(13!=12)
 
